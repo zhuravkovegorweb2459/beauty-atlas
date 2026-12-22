@@ -5,3 +5,20 @@ footer{padding:36px clamp(22px,5vw,74px);display:grid;grid-template-columns:1fr 
 .shop-hero h1{display:block}.shop-bench>*{min-width:0}.shop-bench{--focus:#354710}.shop-bench a:focus-visible,.shop-bench button:focus-visible{outline-color:#354710}.shop-end{--focus:#202818}.shop-ticket{--focus:#202818}
 @media(max-width:370px){.bench-copy h2{font-size:clamp(2.7rem,13vw,3rem)}.shop-bench{grid-template-columns:minmax(0,1fr)}.bench-meta{flex-wrap:wrap}}
 .spa-team dd .spa-link{display:block;margin-top:8px}
+/* V3: preserve the editorial art direction, improve real touch targets and interaction states. */
+.spa-brand,.shop-brand,footer nav a,.spa-head nav a,.shop-head nav a,.spa-ticker a,.bench-copy a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+footer nav a{padding:4px 0}.spa-ticker a{font-size:.875rem}.shop-ticket>small,.shop-mast,.bench-meta{font-size:.75rem}
+.angle-status:empty{display:none}.angle-status{display:block;font-size:.875rem;flex-basis:100%}.bench-meta:last-child{flex-wrap:wrap}
+[data-edit]{display:block;min-height:44px;text-decoration:underline;text-underline-offset:4px;font-weight:650;margin-top:8px;padding:8px 0}
+[data-summary]{font-size:1.05rem;font-weight:650;line-height:1.5}
+.ritual-row>span:nth-child(3),.work-table button>span:nth-child(n+2),[data-cost],[data-summary]{font-variant-numeric:tabular-nums}
+@media(max-width:760px){.spa-head nav a,.shop-head nav a{min-height:44px;font-size:.875rem}.spa-ticker{padding-top:7px;padding-bottom:7px}.shop-mast{font-size:.72rem}.bench-meta{font-size:.75rem}.bench-meta button{font-size:.78rem}footer nav{gap:4px 24px}.spa-album span,.inside-photos span{font-size:.82rem}}
+@media(max-width:370px){.spa-head nav a,.shop-head nav a{font-size:.82rem}.shop-mast{font-size:.68rem}.bench-meta{font-size:.72rem}.shop-ticket>small{font-size:.72rem}.spa-album span,.inside-photos span{font-size:.78rem}}
+/* V3 video-informed refinement: remove redundant signposts, preserve functional labels. */
+.spa-hero h1{margin-top:0}.spa-object h2,.spa-team h2,.spa-end h2{margin-top:0}
+.section-top h2{grid-column:2}.ritual-row{grid-template-columns:minmax(0,1fr) max-content;gap:12px}.ritual-row>span:last-child{justify-self:end;text-align:right;font-weight:650;white-space:nowrap}.ritual-row>span:first-child{min-width:0}.ritual-row>span:last-child small{font-weight:500}.spa .ritual-list>p:first-child{margin-bottom:20px}
+.shop-price h2,.shop-crew h2,.bench-copy h2,.shop-end h2{margin-top:0}.inside-head{justify-content:flex-end}
+.crew-sheet article{grid-template-columns:minmax(0,1fr) max-content}.crew-sheet button{padding:10px 12px;font-size:.88rem;font-weight:650}.crew-sheet button:active,.shop-ticket .action:active{transform:translateY(2px);background:#354710;color:#f1ffc1}
+.object-ripple{display:none;pointer-events:none}.spa-object .object-ripple{display:block;position:absolute;left:50%;top:45%;width:48%;aspect-ratio:1;border:1px solid #fff9;border-radius:50%;box-shadow:0 0 0 10px #fff3,0 0 28px #fff6;opacity:0;transform:translate(-50%,-50%);z-index:1;mix-blend-mode:screen}
+@media(max-width:760px){.section-top h2{grid-column:1}.ritual-row{grid-template-columns:minmax(0,1fr) max-content;gap:12px}.crew-sheet article{grid-template-columns:minmax(0,1fr) max-content}.inside-head{justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){.object-ripple{display:none!important}.crew-sheet button:active,.shop-ticket .action:active{transform:none}}

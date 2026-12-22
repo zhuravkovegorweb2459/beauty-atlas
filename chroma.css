@@ -12,3 +12,19 @@ dialog{color:var(--ink);background:var(--paper);border:1px solid var(--ink);padd
 @media(max-width:1020px){.cover-type h1{font-size:clamp(3.4rem,8.5vw,6.3rem)}.nail-poster h1{font-size:9.1vw}}
 @media(max-width:700px){.cover-type h1{font-size:clamp(3rem,11.3vw,6rem);letter-spacing:-.035em}.nail-poster h1{font-size:clamp(2.35rem,8.8vw,5rem);letter-spacing:-.025em}}
 @media(max-width:360px){.nail-poster h1{font-size:8.5vw}}
+/* Editorial accessibility pass: labels remain legible; all touch controls stay at least 44 px. */
+.form-hint{font-size:.875rem;line-height:1.45;color:#51434d}
+.booking-summary{font-size:1rem;font-weight:600;line-height:1.4;border-top:1px solid currentColor;padding-top:12px}
+button:disabled{opacity:.55;cursor:not-allowed;transform:none}
+[data-photo] span{width:44px;height:44px}
+footer nav a{min-height:44px}
+@media(max-width:700px){.issue,.cover-end{font-size:.82rem;flex-wrap:wrap}.object-meta,.palette-index,.eyebrow,.caption,figcaption,.form-hint{font-size:.875rem;line-height:1.45}.price small,.nail-tickets small{font-size:.875rem}.service-list article p{font-size:.9rem}}
+/* Motion reflects the specific object, never an ambient animation. */
+.hair-v2 .page-stage{perspective:850px;overflow:hidden;background:#d7c6ba;display:grid;place-items:center}
+.hair-v2 .page-stage img{max-height:65vh;object-fit:contain;backface-visibility:hidden}
+.lacquer-stroke{display:block;width:90px;height:7px;border-radius:68% 28% 42% 26%;background:#be3043;transform-origin:left center;box-shadow:inset 0 1px 1px #ffffff90;margin-top:-8px;margin-bottom:-10px}
+.swatches button{transition:box-shadow .16s,transform .12s}
+.swatches button:active{transform:scale(.91)}
+.gallery-controls button:active,.choices button:active,.service-list button:active,.nail-tickets button:active{transform:scale(.96)}
+.nail-tape span:not(:last-child)::after{display:none}
+@media(prefers-reduced-motion:reduce){.swatches button{transition:none!important}.swatches button:active,.gallery-controls button:active,.choices button:active,.service-list button:active,.nail-tickets button:active,.btn:active,.outline:active,.btn:hover,.outline:hover{transform:none}}
